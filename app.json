@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "MyApp",
+    "slug": "my-app",
+    "version": "1.0.0",
+    "sdkVersion": "49.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "5b161de0-e30d-461d-aa99-8a867a88179c"
+      }
+    },
+    "android": {
+      "package": "com.khanit08.myapp"
+    }
+  }
+}
